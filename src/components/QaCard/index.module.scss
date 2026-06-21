@@ -1,0 +1,93 @@
+@use '@/styles/variables.scss' as *;
+
+.card {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+  margin-bottom: $spacing-md;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.95;
+  }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: $spacing-xs;
+  margin-bottom: $spacing-sm;
+}
+
+.statusTag {
+  padding: 4rpx 12rpx;
+  border-radius: $radius-round;
+}
+
+.statusTag {
+  background: rgba($color-primary, 0.1);
+
+  .statusText {
+    font-size: $font-size-xs;
+    color: $color-primary;
+    font-weight: $font-weight-medium;
+  }
+}
+
+.anonymous {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.question {
+  display: block;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  line-height: $line-height-tight;
+  margin-bottom: $spacing-xs;
+}
+
+.questionDetail {
+  display: block;
+  font-size: $font-size-md;
+  color: $color-text-secondary;
+  line-height: $line-height-normal;
+  @include text-ellipsis-multi(2);
+  margin-bottom: $spacing-md;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.askerInfo {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.answerInfo {
+  display: flex;
+  align-items: center;
+  gap: $spacing-xs;
+}
+
+.answerCount {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.recommendedTag {
+  background: rgba($color-gold, 0.15);
+  padding: 2rpx 10rpx;
+  border-radius: $radius-round;
+}
+
+.recommendedText {
+  font-size: $font-size-xs;
+  color: $color-gold;
+  font-weight: $font-weight-medium;
+}

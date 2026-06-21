@@ -1,0 +1,40 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -$spacing-sm;
+  margin-right: -$spacing-sm;
+}
+
+.dimItem {
+  width: calc(50% - #{$spacing-sm} * 2);
+  margin: 0 $spacing-sm $spacing-md;
+  background: $color-bg-page;
+  border-radius: $radius-md;
+  padding: $spacing-sm $spacing-md;
+}
+
+.dimHeader {
+  display: flex;
+  align-items: center;
+  margin-bottom: $spacing-xs;
+}
+
+.dimIcon {
+  font-size: $font-size-md;
+  margin-right: 6rpx;
+}
+
+.dimLabel {
+  font-size: $font-size-sm;
+  color: $color-dimension-text;
+  font-weight: $font-weight-medium;
+}
+
+.dimContent {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: $line-height-normal;
+  @include text-ellipsis-multi(3);
+}

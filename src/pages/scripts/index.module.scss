@@ -1,0 +1,83 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  min-height: 100vh;
+  padding-bottom: 120rpx;
+}
+
+.tabBar {
+  display: flex;
+  background: $color-bg-card;
+  padding: $spacing-sm $spacing-lg;
+  box-shadow: $shadow-card;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.tabItem {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: $button-height-sm;
+  border-radius: $radius-round;
+  transition: all $transition-base;
+
+  &:first-child {
+    margin-right: $spacing-sm;
+  }
+
+  &.active {
+    background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  }
+
+  &:not(.active) {
+    background: $color-bg-page;
+  }
+}
+
+.tabText {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+
+  &.active {
+    color: $color-text-white;
+  }
+
+  &:not(.active) {
+    color: $color-text-secondary;
+  }
+}
+
+.content {
+  padding: $spacing-md $spacing-lg;
+}
+
+.fabBtn {
+  position: fixed;
+  bottom: 180rpx;
+  right: $spacing-lg;
+  z-index: 100;
+}
+
+.fabButton {
+  @include button-reset;
+  width: 112rpx;
+  height: 112rpx;
+  border-radius: $radius-round;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  box-shadow: 0 8rpx 24rpx rgba($color-primary, 0.4);
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.9;
+    transform: scale(0.95);
+  }
+}
+
+.fabText {
+  font-size: $font-size-sm;
+  color: $color-text-white;
+  font-weight: $font-weight-semibold;
+}

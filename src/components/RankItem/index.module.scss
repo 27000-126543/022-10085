@@ -1,0 +1,139 @@
+@use '@/styles/variables.scss' as *;
+
+.item {
+  display: flex;
+  align-items: center;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-md $spacing-lg;
+  box-shadow: $shadow-card;
+  margin-bottom: $spacing-sm;
+}
+
+.rankBadge {
+  width: 48rpx;
+  height: 48rpx;
+  border-radius: $radius-round;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: $spacing-sm;
+  background: $color-bg-page;
+  flex-shrink: 0;
+
+  &.rank1 {
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+  }
+
+  &.rank2 {
+    background: linear-gradient(135deg, #C0C0C0, #A8A8A8);
+  }
+
+  &.rank3 {
+    background: linear-gradient(135deg, #CD7F32, #B87333);
+  }
+}
+
+.rankText {
+  font-size: $font-size-md;
+  font-weight: $font-weight-bold;
+  color: $color-text-tertiary;
+
+  &.rank1,
+  &.rank2,
+  &.rank3 {
+    color: $color-text-white;
+  }
+}
+
+.storeAvatar {
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: $radius-md;
+  margin-right: $spacing-md;
+  flex-shrink: 0;
+}
+
+.storeInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.storeNameRow {
+  display: flex;
+  align-items: center;
+  margin-bottom: $spacing-xs;
+}
+
+.storeName {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  @include text-ellipsis;
+  margin-right: $spacing-xs;
+}
+
+.trendUp {
+  color: $color-compliant;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-bold;
+}
+
+.trendDown {
+  color: $color-noncompliant;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-bold;
+}
+
+.trendSame {
+  color: $color-text-tertiary;
+  font-size: $font-size-sm;
+}
+
+.statsRow {
+  display: flex;
+  align-items: center;
+}
+
+.stat {
+  display: flex;
+  align-items: baseline;
+}
+
+.statValue {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  font-weight: $font-weight-medium;
+  margin-right: 4rpx;
+}
+
+.statLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.statDivider {
+  width: 1rpx;
+  height: 20rpx;
+  background: $color-divider;
+  margin: 0 $spacing-sm;
+}
+
+.scoreWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: $spacing-sm;
+  flex-shrink: 0;
+}
+
+.score {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $color-primary;
+}
+
+.scoreLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}

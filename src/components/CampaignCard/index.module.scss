@@ -1,0 +1,89 @@
+@use '@/styles/variables.scss' as *;
+
+.card {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+  margin-bottom: $spacing-md;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $spacing-sm;
+}
+
+.categoryTag {
+  background: $color-dimension-bg;
+  padding: 4rpx 16rpx;
+  border-radius: $radius-round;
+}
+
+.categoryText {
+  font-size: $font-size-xs;
+  color: $color-dimension-text;
+  font-weight: $font-weight-medium;
+}
+
+.validPeriod {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.title {
+  display: block;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-md;
+}
+
+.section {
+  margin-bottom: $spacing-md;
+}
+
+.sectionLabel {
+  display: block;
+  font-size: $font-size-sm;
+  color: $color-primary;
+  font-weight: $font-weight-medium;
+  margin-bottom: $spacing-xs;
+}
+
+.sectionContent {
+  display: block;
+  font-size: $font-size-md;
+  color: $color-text-secondary;
+  line-height: $line-height-normal;
+}
+
+.nonStackItem {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 4rpx;
+}
+
+.nonStackDot {
+  color: $color-noncompliant;
+  font-weight: $font-weight-bold;
+  margin-right: $spacing-xs;
+  font-size: $font-size-md;
+}
+
+.nonStackText {
+  font-size: $font-size-md;
+  color: $color-text-secondary;
+  line-height: $line-height-normal;
+}
+
+.updateInfo {
+  padding-top: $spacing-sm;
+  border-top: 1rpx solid $color-divider;
+}
+
+.updateText {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}

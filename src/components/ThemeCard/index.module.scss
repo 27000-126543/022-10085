@@ -1,0 +1,120 @@
+@use '@/styles/variables.scss' as *;
+
+.card {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+  margin-bottom: $spacing-md;
+}
+
+.categoryTag {
+  display: inline-flex;
+  align-items: center;
+  background: $color-tag-bg;
+  padding: 6rpx 16rpx;
+  border-radius: $radius-round;
+  margin-bottom: $spacing-sm;
+}
+
+.categoryText {
+  font-size: $font-size-xs;
+  color: $color-tag-text;
+  font-weight: $font-weight-medium;
+}
+
+.title {
+  display: block;
+  font-size: $font-size-xl;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  line-height: $line-height-tight;
+  margin-bottom: $spacing-xs;
+}
+
+.subtitle {
+  display: block;
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  margin-bottom: $spacing-md;
+}
+
+.divider {
+  height: 1rpx;
+  background: $color-divider;
+  margin-bottom: $spacing-md;
+}
+
+.cardContent {
+  display: block;
+  font-size: $font-size-md;
+  color: $color-text-secondary;
+  line-height: $line-height-loose;
+  margin-bottom: $spacing-lg;
+}
+
+.keyPoints {
+  margin-bottom: $spacing-lg;
+}
+
+.pointItem {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: $spacing-sm;
+}
+
+.pointDot {
+  width: 10rpx;
+  height: 10rpx;
+  border-radius: 50%;
+  background: $color-primary;
+  margin-top: 12rpx;
+  margin-right: $spacing-sm;
+  flex-shrink: 0;
+}
+
+.pointText {
+  font-size: $font-size-md;
+  color: $color-text-secondary;
+  line-height: $line-height-normal;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.publisher {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.checkinBtn {
+  @include button-reset;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  padding: 0 $spacing-lg;
+  height: $button-height-sm;
+  border-radius: $radius-round;
+  min-width: 140rpx;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.9;
+    transform: scale(0.98);
+  }
+}
+
+.checkinBtnText {
+  font-size: $font-size-sm;
+  color: $color-text-white;
+  font-weight: $font-weight-medium;
+}
+
+.checked {
+  background: $color-bg-hover;
+
+  .checkinBtnText {
+    color: $color-primary;
+  }
+}

@@ -1,0 +1,179 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  min-height: 100vh;
+  padding-bottom: 120rpx;
+}
+
+.topSection {
+  background: linear-gradient(180deg, rgba($color-primary, 0.08) 0%, $color-bg-page 100%);
+  padding: $spacing-lg;
+  margin-bottom: $spacing-sm;
+}
+
+.periodSwitch {
+  display: flex;
+  background: $color-bg-card;
+  border-radius: $radius-round;
+  padding: 4rpx;
+  margin-bottom: $spacing-lg;
+  width: 400rpx;
+}
+
+.periodBtn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 56rpx;
+  border-radius: $radius-round;
+  transition: all $transition-base;
+
+  &.active {
+    background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  }
+
+  &:not(.active) {
+    background: transparent;
+  }
+}
+
+.periodText {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+
+  &.active {
+    color: $color-text-white;
+  }
+
+  &:not(.active) {
+    color: $color-text-secondary;
+  }
+}
+
+.podiumSection {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 $spacing-sm;
+  margin-bottom: $spacing-lg;
+}
+
+.podiumItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 $spacing-sm;
+
+  &.first {
+    order: 2;
+  }
+
+  &.second {
+    order: 1;
+  }
+
+  &.third {
+    order: 3;
+  }
+}
+
+.podiumAvatar {
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: $radius-round;
+  border: 4rpx solid $color-gold;
+  margin-bottom: $spacing-xs;
+
+  .second & {
+    width: 80rpx;
+    height: 80rpx;
+    border-color: #C0C0C0;
+  }
+
+  .third & {
+    width: 80rpx;
+    height: 80rpx;
+    border-color: #CD7F32;
+  }
+}
+
+.podiumCrown {
+  font-size: 40rpx;
+  margin-bottom: 4rpx;
+}
+
+.podiumName {
+  font-size: $font-size-sm;
+  color: $color-text-primary;
+  font-weight: $font-weight-medium;
+  margin-bottom: 4rpx;
+}
+
+.podiumScore {
+  font-size: $font-size-lg;
+  color: $color-primary;
+  font-weight: $font-weight-bold;
+}
+
+.podiumBar {
+  width: 180rpx;
+  border-radius: $radius-md $radius-md 0 0;
+  margin-top: $spacing-xs;
+
+  .first & {
+    height: 120rpx;
+    background: linear-gradient(180deg, #FFD700, #FFA500);
+  }
+
+  .second & {
+    height: 90rpx;
+    width: 160rpx;
+    background: linear-gradient(180deg, #C0C0C0, #A8A8A8);
+  }
+
+  .third & {
+    height: 70rpx;
+    width: 160rpx;
+    background: linear-gradient(180deg, #CD7F32, #B87333);
+  }
+}
+
+.rankingList {
+  padding: $spacing-md $spacing-lg;
+}
+
+.myStoreCard {
+  background: linear-gradient(135deg, rgba($color-primary, 0.05) 0%, rgba($color-primary-light, 0.05) 100%);
+  border: 2rpx solid rgba($color-primary, 0.2);
+  border-radius: $radius-lg;
+  padding: $spacing-md $spacing-lg;
+  margin: $spacing-md $spacing-lg;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.myStoreLabel {
+  font-size: $font-size-sm;
+  color: $color-primary;
+  font-weight: $font-weight-medium;
+}
+
+.myStoreInfo {
+  display: flex;
+  align-items: center;
+}
+
+.myStoreRank {
+  font-size: $font-size-xl;
+  color: $color-primary;
+  font-weight: $font-weight-bold;
+  margin-left: $spacing-xs;
+}
+
+.myStoreName {
+  font-size: $font-size-md;
+  color: $color-text-primary;
+  font-weight: $font-weight-medium;
+}

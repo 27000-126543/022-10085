@@ -1,0 +1,230 @@
+import type { CheckinRecord } from '@/types'
+
+export const checkinRecords: CheckinRecord[] = [
+  {
+    id: 'ck_001',
+    themeId: 'theme_001',
+    consultantName: '林小雅',
+    consultantAvatar: 'https://picsum.photos/id/64/200/200',
+    storeName: '南京西路店',
+    answer: '姐，我特别理解您的顾虑，敏感肌确实需要格外小心。不过光子嫩肤其实有很温和的档位，我们很多敏感肌顾客做了之后反馈都很好。我建议您可以先做个局部测试，感受一下再说。而且我们术后有完整的修复方案，您完全不用担心。',
+    breakdown: {
+      openingEmpathy: '姐，我特别理解您的顾虑，敏感肌确实需要格外小心。',
+      needInquiry: '不过您主要是想改善哪方面呢？是泛红、色沉还是毛孔问题？',
+      solutionBoundary: '光子嫩肤有温和档位，我们很多敏感肌顾客反馈都很好，但具体适不适合需要医生判断。',
+      doctorHandoff: '我帮您约一下王主任的面诊，她对敏感肌的光电治疗特别有经验。',
+      priceExpression: '单次体验价是1280，如果您适合的话，3次疗程会更划算。',
+      followUpPrep: '做完之后我们有3天、7天、14天的回访安排，确保您恢复得很好。'
+    },
+    submitType: 'text',
+    submitTime: '2026-06-22 08:15',
+    likes: 12,
+    isLiked: false,
+    isRecommended: true,
+    supervisorComment: '共情部分做得很好，需求追问可以再深入一些',
+    isCompliant: true
+  },
+  {
+    id: 'ck_002',
+    themeId: 'theme_001',
+    consultantName: '张美琪',
+    consultantAvatar: 'https://picsum.photos/id/91/200/200',
+    storeName: '淮海中路店',
+    answer: '理解您的担心。其实光子嫩肤的温和模式就是为敏感肌设计的，安全系数非常高。建议您先来做个皮肤检测，让医生看看您的皮肤状况适不适合，然后再决定。',
+    breakdown: {
+      openingEmpathy: '理解您的担心，敏感肌选择项目确实要慎重。',
+      needInquiry: '您之前有做过光电类的项目吗？有没有过敏的经历？',
+      solutionBoundary: '光子嫩肤温和模式专为敏感肌设计，但需皮肤检测确认。',
+      doctorHandoff: '我帮您安排皮肤检测，王主任会根据您的具体情况给建议。',
+      priceExpression: '检测是免费的，如果适合做光子，我们这个月有体验价980。',
+      followUpPrep: '术后第二天我们会有专属客服跟进您的恢复情况。'
+    },
+    submitType: 'voice',
+    submitTime: '2026-06-22 08:22',
+    likes: 8,
+    isLiked: true,
+    isRecommended: false,
+    isCompliant: true
+  },
+  {
+    id: 'ck_003',
+    themeId: 'theme_001',
+    consultantName: '王思涵',
+    consultantAvatar: 'https://picsum.photos/id/177/200/200',
+    storeName: '陆家嘴店',
+    answer: '敏感肌完全可以做光子嫩肤的，我们有很多成功案例。您放心，效果特别好，很多顾客做完一次就看到了明显改善。',
+    breakdown: {
+      openingEmpathy: '很多敏感肌顾客一开始也有这样的顾虑。',
+      needInquiry: '您主要想改善什么皮肤问题呢？',
+      solutionBoundary: '我们有很多成功案例，效果特别好。',
+      doctorHandoff: '医生会帮您评估的，放心。',
+      priceExpression: '现在做很划算，单次才980。',
+      followUpPrep: '做完记得按时敷面膜就行。'
+    },
+    submitType: 'text',
+    submitTime: '2026-06-22 08:30',
+    likes: 2,
+    isLiked: false,
+    isRecommended: false,
+    supervisorComment: '共情不足，开场过于直接；方案边界缺少安全提示；价格表达合规性需注意',
+    isCompliant: false
+  },
+  {
+    id: 'ck_004',
+    themeId: 'theme_001',
+    consultantName: '陈雨萱',
+    consultantAvatar: 'https://picsum.photos/id/338/200/200',
+    storeName: '南京西路店',
+    answer: '姐，我特别理解您的心情。很多来我们这里的敏感肌顾客一开始都很紧张，但做了之后都特别满意。我们光子嫩肤有专门的敏感肌档位，非常温和。我先帮您约个皮肤检测，让医生评估一下，然后我们再一起看适不适合，好吗？',
+    breakdown: {
+      openingEmpathy: '姐，我特别理解您的心情，很多敏感肌顾客一开始都很紧张。',
+      needInquiry: '您平时皮肤泛红严重吗？有没有用什么特殊的护肤品？',
+      solutionBoundary: '我们有专门的敏感肌档位，非常温和，但需要医生评估后再决定。',
+      doctorHandoff: '我先帮您约王主任的皮肤检测，她特别擅长敏感肌方案设计。',
+      priceExpression: '检测是免费的，如果适合的话，我们有新客体验价1080，比正价优惠不少。',
+      followUpPrep: '术后我们会有专属的敏感肌护理方案，3天、7天、14天都会回访您。'
+    },
+    submitType: 'voice',
+    submitTime: '2026-06-22 08:35',
+    likes: 15,
+    isLiked: false,
+    isRecommended: true,
+    supervisorComment: '整体逻辑清晰，共情到位，需求追问可以再深入一些，价格表达合规',
+    isCompliant: true
+  },
+  {
+    id: 'ck_005',
+    themeId: 'theme_002',
+    consultantName: '赵婉婷',
+    consultantAvatar: 'https://picsum.photos/id/1027/200/200',
+    storeName: '静安寺店',
+    answer: '姐，您的预算很充足，但我不建议您一次做太多项目。先解决您最在意的问题，其他可以后续再考虑。这样效果更集中，恢复也更方便。',
+    breakdown: {
+      openingEmpathy: '姐，您想一次性改善多个问题，这个想法我能理解。',
+      needInquiry: '不过我想先了解一下，您目前最想解决的是哪方面的问题？',
+      solutionBoundary: '我不建议一次做太多，先集中解决最核心的问题，效果更好。',
+      doctorHandoff: '我帮您约李主任，他会根据您的情况给出最优方案，不是最贵方案。',
+      priceExpression: '我们先做核心项目，预算大概在2万左右，后续看效果再决定。',
+      followUpPrep: '每次做完我们都会跟踪效果，确保每分钱都花在刀刃上。'
+    },
+    submitType: 'text',
+    submitTime: '2026-06-21 08:18',
+    likes: 20,
+    isLiked: true,
+    isRecommended: true,
+    supervisorComment: '非常好！主动给顾客做减法，体现了专业和诚意',
+    isCompliant: true
+  },
+  {
+    id: 'ck_006',
+    themeId: 'theme_002',
+    consultantName: '刘佳琪',
+    consultantAvatar: 'https://picsum.photos/id/64/200/200',
+    storeName: '陆家嘴店',
+    answer: '姐，预算充足的话我们可以给您搭配一个全脸抗衰套餐，热玛吉+超声炮+光子嫩肤一起做效果最好，还能享受套餐优惠。',
+    breakdown: {
+      openingEmpathy: '姐，您对我们的项目很感兴趣，我特别开心。',
+      needInquiry: '您之前有了解过我们的抗衰项目吗？',
+      solutionBoundary: '热玛吉+超声炮+光子嫩肤组合效果最好，套餐价更优惠。',
+      doctorHandoff: '我帮您约面诊，医生会设计完整方案。',
+      priceExpression: '三个项目一起做套餐价59800，比单做省了将近2万。',
+      followUpPrep: '做完后我们会定期回访跟进效果。'
+    },
+    submitType: 'text',
+    submitTime: '2026-06-21 08:25',
+    likes: 3,
+    isLiked: false,
+    isRecommended: false,
+    supervisorComment: '过度推荐！没有评估需求就直接推销套餐，需要改进',
+    isCompliant: false
+  },
+  {
+    id: 'ck_007',
+    themeId: 'theme_003',
+    consultantName: '孙晓芸',
+    consultantAvatar: 'https://picsum.photos/id/91/200/200',
+    storeName: '淮海中路店',
+    answer: '欢迎您第一次来我们店！先别着急看项目，我陪您参观一下我们的环境，顺便聊聊您平时都关注哪些方面的保养？',
+    breakdown: {
+      openingEmpathy: '欢迎您第一次来！第一次到医美机构可能会有点紧张，很正常。',
+      needInquiry: '您平时有关注皮肤管理吗？最想改善哪方面呢？',
+      solutionBoundary: '我们不急着推荐项目，先了解您的需求和期望。',
+      doctorHandoff: '等了解完您的需求后，我帮您安排医生面诊，这样更有针对性。',
+      priceExpression: '第一次来我们有新客体验项目，但先看看适不适合您。',
+      followUpPrep: '回去后有什么问题随时联系我，我加您微信方便沟通。'
+    },
+    submitType: 'voice',
+    submitTime: '2026-06-20 08:20',
+    likes: 18,
+    isLiked: false,
+    isRecommended: true,
+    isCompliant: true
+  },
+  {
+    id: 'ck_008',
+    themeId: 'theme_004',
+    consultantName: '周文静',
+    consultantAvatar: 'https://picsum.photos/id/177/200/200',
+    storeName: '南京西路店',
+    answer: '抗衰不是一步到位的，我们给顾客设置的阶段目标是：第一个月改善肤质，第三个月看到紧致效果，半年后整体提升。这样您每一步都有明确的期待。',
+    breakdown: {
+      openingEmpathy: '我理解您希望尽快看到效果，抗衰确实是大家都关心的问题。',
+      needInquiry: '您之前有做过抗衰项目吗？对效果有什么具体期望？',
+      solutionBoundary: '抗衰是渐进过程，我们设置阶段性目标，让您每步都有明确期待。',
+      doctorHandoff: '李主任会根据您的面部情况制定个性化方案，包括每个阶段的预期效果。',
+      priceExpression: '整个疗程3次，总价19800，平均每次6600，效果是逐步提升的。',
+      followUpPrep: '每次做完后我们都会拍照记录对比，让您清楚看到变化。'
+    },
+    submitType: 'text',
+    submitTime: '2026-06-19 08:28',
+    likes: 14,
+    isLiked: true,
+    isRecommended: true,
+    isCompliant: true
+  },
+  {
+    id: 'ck_009',
+    themeId: 'theme_005',
+    consultantName: '吴芷晴',
+    consultantAvatar: 'https://picsum.photos/id/338/200/200',
+    storeName: '静安寺店',
+    answer: '术后3天内最重要的是补水修复，第7天我们会安排您回来复查恢复情况，同时看看后续项目的衔接。很多顾客在恢复期就发现还需要配合水光针，效果会加倍。',
+    breakdown: {
+      openingEmpathy: '做完项目后好好护理特别重要，我给您详细说一下注意事项。',
+      needInquiry: '您平时在家有做基础护肤吗？用的什么产品？',
+      solutionBoundary: '术后3天补水修复最关键，第7天复查，恢复期可能发现需要配合其他项目。',
+      doctorHandoff: '第7天复查时医生也会评估恢复情况，看是否需要调整护理方案。',
+      priceExpression: '术后修复产品我们有专门的套餐，680一套，比单买优惠30%。',
+      followUpPrep: '3天、7天、14天我们都会主动联系您，确保恢复顺利。'
+    },
+    submitType: 'voice',
+    submitTime: '2026-06-18 08:32',
+    likes: 10,
+    isLiked: false,
+    isRecommended: false,
+    isCompliant: true
+  },
+  {
+    id: 'ck_010',
+    themeId: 'theme_006',
+    consultantName: '郑梦瑶',
+    consultantAvatar: 'https://picsum.photos/id/1027/200/200',
+    storeName: '陆家嘴店',
+    answer: '姐，我理解预算是一个考虑因素，我们其实有分期方案，每月只需要一千多，就像日常护肤的开销一样。而且现在锁定价格，以后涨价也不影响您。',
+    breakdown: {
+      openingEmpathy: '姐，我完全理解，性价比确实是需要考虑的。',
+      needInquiry: '您心里大概的预算范围是多少？我可以帮您匹配最合适的方案。',
+      solutionBoundary: '我们有灵活的分期方案，不是降低品质而是降低一次性压力。',
+      doctorHandoff: '我帮您约医生面诊，确定最适合您的方案后，我们再聊支付方式。',
+      priceExpression: '分期每月只要1280，相当于每天42元，比一杯咖啡贵一点而已。',
+      followUpPrep: '做完后我们有完整的术后跟踪，确保您花的每一分钱都值得。'
+    },
+    submitType: 'text',
+    submitTime: '2026-06-17 08:40',
+    likes: 9,
+    isLiked: false,
+    isRecommended: false,
+    supervisorComment: '分期类比很生动，但注意不要过度强调低价，重点还是价值',
+    isCompliant: true
+  }
+]
